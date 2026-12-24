@@ -6,7 +6,7 @@
 | **Fase do roadmap** | `Fase 7 — Painel / Experiência` |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-704-horus-rbac` |
-| **PR** | [#29](https://github.com/mclovin137/Horus/pull/29) |
+| **PR** | [#29](https://github.com/Cris042/Horus/pull/29) |
 | **Depende de** | `T-701` (painel) |
 | **Requisitos atendidos** | `RNF-H-010` |
 | **ADRs relacionados** | `ADR-0002` (sem auth no domínio), `ADR-0008` |

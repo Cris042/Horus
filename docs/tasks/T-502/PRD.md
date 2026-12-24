@@ -6,7 +6,7 @@
 | **Fase do roadmap** | `Fase 5 — Horus core` |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-502-correlation-model` |
-| **PR** | [#35](https://github.com/mclovin137/Horus/pull/35) |
+| **PR** | [#35](https://github.com/Cris042/Horus/pull/35) |
 | **Depende de** | `T-501` (camada de consulta), `T-403` (propagação ponta a ponta) |
 | **Requisitos atendidos** | `RF-H-001`, `RF-H-002`, `RF-H-004` |
 | **ADRs relacionados** | `ADR-0007`, `ADR-0008` |

@@ -6,7 +6,7 @@
 | **Fase do roadmap** | Fase 0 — Fundação |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-004-ci-build` |
-| **PR** | [#4](https://github.com/mclovin137/Horus/pull/4) |
+| **PR** | [#4](https://github.com/Cris042/Horus/pull/4) |
 | **Depende de** | `T-002` |
 | **Requisitos atendidos** | — (valida indiretamente RNF-014: o Horus compila) |
 | **ADRs relacionados** | — |

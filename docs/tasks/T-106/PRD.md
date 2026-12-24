@@ -6,7 +6,7 @@
 | **Fase do roadmap** | Fase 1 — Microsserviços de domínio |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-106-db-isolation` |
-| **PR** | [#14](https://github.com/mclovin137/Horus/pull/14) |
+| **PR** | [#14](https://github.com/Cris042/Horus/pull/14) |
 | **Depende de** | `T-105` |
 | **Requisitos atendidos** | RNF-002, RNF-003 |
 | **ADRs relacionados** | ADR-0002 (banco por serviço) |
