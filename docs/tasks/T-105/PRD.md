@@ -6,7 +6,7 @@
 | **Fase do roadmap** | Fase 1 — Microsserviços de domínio |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-105-flyway-migrations` |
-| **PR** | [#12](https://github.com/mclovin137/Horus/pull/12) |
+| **PR** | [#12](https://github.com/Cris042/Horus/pull/12) |
 | **Depende de** | `T-101` (scaffold) |
 | **Requisitos atendidos** | RF-028, RNF-015 |
 | **ADRs relacionados** | ADR-0002 (banco por serviço), ADR-0005 (Flyway) |

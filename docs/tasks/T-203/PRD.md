@@ -6,7 +6,7 @@
 | **Fase do roadmap** | `Fase 2 — Entrada e teste de carga` |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-203-locust-scenarios` |
-| **PR** | [#31](https://github.com/mclovin137/Horus/pull/31) |
+| **PR** | [#31](https://github.com/Cris042/Horus/pull/31) |
 | **Depende de** | `T-202` (API de controle) |
 | **Requisitos atendidos** | `RF-004`, `RNF-016` |
 | **ADRs relacionados** | — |

@@ -6,7 +6,7 @@
 | **Fase do roadmap** | `Fase 4 — Telemetria base (OpenTelemetry)` |
 | **Status** | `Entregue` |
 | **Branch** | `task/T-403-worker-otel-amqp` |
-| **PR** | [#34](https://github.com/mclovin137/Horus/pull/34) |
+| **PR** | [#34](https://github.com/Cris042/Horus/pull/34) |
 | **Depende de** | `T-303` (worker Rust) |
 | **Requisitos atendidos** | `RF-029`, `RF-H-004` |
 | **ADRs relacionados** | `ADR-0007` (propagação de contexto) |
