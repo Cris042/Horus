@@ -32,7 +32,7 @@ flowchart LR
     LT["Carga<br/>FastAPI + Locust"] --> LB["NGINX"]
     LB --> PR["Prontuário"] & PG["Payment"] & IN["Invoice"] & SO["SAGA"]
     SO --> PG & IN
-    PR -->|relatórios| MQ[["RabbitMQ"]] --> WK["Worker Rust"]
+    IN -->|relatórios| MQ[["RabbitMQ"]] --> WK["Worker Rust"]
     PR & PG & IN & SO & WK -.OTLP.-> OC["OpenTelemetry<br/>Collector"]
     OC --> J["Jaeger"] & L["Loki"] & P["Prometheus"]
     J & L & P --> H["Horus<br/>correlação e painel"]
